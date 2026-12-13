@@ -1,3 +1,4 @@
+<!-- repoatlas:generated-collection:start -->
 # 🧰 Ferramentas
 
 Projetos públicos organizados por finalidade e participação.
@@ -29,3 +30,4 @@ Transforma requisitos e fluxos em wireframes revisáveis.
 ### 🧰 [MyTools](https://github.com/PHnsilva/MyTools) [![PHnsilva/MyTools](https://img.shields.io/badge/GitHub-PHnsilva%2FMyTools-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/MyTools) · 👤 Individual
 
 Central local para selecionar ferramentas e copiar instruções de uso.
+<!-- repoatlas:generated-collection:end -->
